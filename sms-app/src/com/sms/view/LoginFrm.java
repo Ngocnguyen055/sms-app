@@ -2,11 +2,10 @@ package com.sms.view;
 
 import com.sms.dao.UserDAO;
 import com.sms.entity.User;
-
-import javax.swing.*;
-import javax.swing.border.EmptyBorder;
 import java.awt.*;
 import java.awt.event.ActionEvent;
+import javax.swing.*;
+import javax.swing.border.EmptyBorder;
 
 /**
  * LoginFrm - per spec section C.3.1
